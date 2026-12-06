@@ -173,7 +173,7 @@ The Theatre project supports automated deployment to Google Cloud VMs using clou
    - `GCP_PROJECT_ID`: Your Google Cloud project ID
    - `GCP_PROJECT_NUMBER`: Your Google Cloud project number
    - `GCP_ZONE`: The zone for your VM (e.g., `us-central1-a`)
-   - `GCP_SA_EMAIL`: Service account email with Compute Engine permissions
+   - `GCP_SA_KEY`: Google Cloud service-account key JSON for the current workflow authentication
    - `GOCRYPTFS_PASSWORD`: Password for encrypting media files
    - `DUCKDNS_TOKEN`: Your DuckDNS authentication token
 4. GitHub repository variables configured:
@@ -181,7 +181,7 @@ The Theatre project supports automated deployment to Google Cloud VMs using clou
    - `GCP_MEDIA_DISK_NAME`: Media disk name (defaults to `theatre-media-disk`)
    - `DOMAIN_NAME`: Your DuckDNS domain (e.g., `movietheatre.duckdns.org`)
    - `DUCKDNS_DOMAIN`: Your DuckDNS subdomain (e.g., `movietheatre`)
-5. Workload Identity Federation configured between GitHub and GCP
+5. Review the [workflow permission and authentication boundaries](docs/WORKFLOW-PERMISSIONS.md). The current workflows use the service-account key above, not Workload Identity Federation; GitHub token permissions remain `contents: read`.
 
 ### Full Stack Deployment (Recommended)
 
