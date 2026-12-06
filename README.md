@@ -631,7 +631,7 @@ With the default schedule, the VM runs for 16 hours per day instead of 24 hours,
 
 ### Contributing
 
-Contributions to automation improvements are welcome! Check the [GitHub Issues](../../issues) for current tasks or open a new issue to propose enhancements.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for development standards, local checks and the pull-request workflow. Check the [GitHub Issues](https://github.com/szmyty/theatre/issues) for current tasks or propose a focused enhancement.
 
 ## License
 
