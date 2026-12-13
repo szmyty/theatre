@@ -1,9 +1,9 @@
 # Build Caddy with DuckDNS module for automatic HTTPS via DNS-01 challenge
-FROM caddy:2.11.3-builder AS builder
+FROM caddy:2.11.9-builder AS builder
 
 RUN xcaddy build \
     --with github.com/caddy-dns/duckdns
 
-FROM caddy:2.11.3
+FROM caddy:2.11.9
 
 COPY --from=builder /usr/bin/caddy /usr/bin/caddy
